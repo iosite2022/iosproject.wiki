@@ -31,7 +31,7 @@ git add --all
 ```
 ### [commits](#commit) the [staging area](#stagin-area) changes to the local [repository](#términos-básicos)
 ```
-> git commit
+git commit
 ```
 ### automatically stage all modified files to be committed in our [repository](#términos-básicos)
 ```
