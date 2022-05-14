@@ -1,0 +1,39 @@
+#Comandos de GIT
+
+##Terminología
+![imagen](https://user-images.githubusercontent.com/102711643/168440874-2fe32561-bc03-4fda-9dce-c146691f79c4.png)
+
+##Flujo de trabajo
+![imagen](https://user-images.githubusercontent.com/102711643/168440904-a9b83292-75ef-43f4-9328-0e90e8050ba0.png)
+
+##Comandos más usados y sintáxis
+adds a file to the Git staging area
+git add fileName
+
+add all the files in a repository to the staging
+git add -A
+git add --all
+
+commits the staged changes to the local repository
+git commit
+
+automatically stage all modified files to be committed in our repository
+git commit -a
+(allows you to skip over running “git add” on all changed files)
+
+add a commit message to a commit
+git commit -m "feat: commit message"
+
+edit/rectify our previous commit
+git commit --amend -m "feat: Add runApp() function and update init file"
+
+unstage files from
+git reset HEAD -- path/to/file
+
+unstage everything at once
+git reset HEAD -- .
+
+============git commit example
+git add -A
+git commit -m "Commit message or changes"
+git push
