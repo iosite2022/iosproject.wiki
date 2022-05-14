@@ -16,31 +16,24 @@ El "Stagin area" se refiere la preparación de archivos que forman parte del pr�
 adds a file to the [staging area](#stagin-area)
 > git add fileName
 
-add all the files in a repository to the [staging area](#stagin-area)
->git add -A
-or
->git add --all
-
-[commits](#commit) the [staging area](#stagin-area) changes to the local repository
+### add all the files in a repository to the [staging area](#stagin-area)
+> git add -A 
+or 
+> git add --all 
+### [commits](#commit) the [staging area](#stagin-area) changes to the local [repository](#términos-básicos)
 git commit
-
-automatically stage all modified files to be committed in our [repository](#términos-básicos)
-git commit -a
+### automatically stage all modified files to be committed in our [repository](#términos-básicos)
+> git commit -a
 (allows you to skip over running “git add” on all changed files)
-
-add a commit message to a commit
-git commit -m "feat: commit message"
-
-edit/rectify our previous commit
-git commit --amend -m "feat: Add runApp() function and update init file"
-
-unstage files from
-git reset HEAD -- path/to/file
-
-unstage everything at once
-git reset HEAD -- .
-
-============git commit example
-git add -A
-git commit -m "Commit message or changes"
-git push
+### add a commit message to a [commit](#commit)
+> git commit -m "feat: commit message"
+### edit/rectify our previous [commit](#commit)
+> git commit --amend -m "feat: Add runApp() function and update init file"
+### unstage files from [staging area](#stagin-area)
+> git reset HEAD -- path/to/file
+### unstage everything at once
+> git reset HEAD -- .
+### git commit example
+> git add -A
+> git commit -m "Commit message or changes"
+> git push
