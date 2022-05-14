@@ -32,6 +32,8 @@ Lista de comandos frecuentemente usados al manejar repositorios.
 ### unstage everything at once
 > git reset HEAD -- .
 ### git commit example
-> git add -A
-> git commit -m "Commit message or changes"
-> git push
+```
+git add -A
+git commit -m "Commit message or changes"
+git push
+```
