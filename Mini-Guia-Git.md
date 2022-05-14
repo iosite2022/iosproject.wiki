@@ -2,6 +2,7 @@
 
 ## Terminología
 ![imagen](https://user-images.githubusercontent.com/102711643/168440874-2fe32561-bc03-4fda-9dce-c146691f79c4.png)
+[Términos de Git que debes conocer](https://ed.team/comunidad/terminos-de-git-que-debes-conocer).
 
 ## Flujo de trabajo
 ![imagen](https://user-images.githubusercontent.com/102711643/168440904-a9b83292-75ef-43f4-9328-0e90e8050ba0.png)
