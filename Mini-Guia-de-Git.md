@@ -27,7 +27,7 @@ git add -A
 ```
 or
 ```
---all 
+git add --all 
 ```
 ### [commits](#commit) the [staging area](#stagin-area) changes to the local [repository](#términos-básicos)
 ```
