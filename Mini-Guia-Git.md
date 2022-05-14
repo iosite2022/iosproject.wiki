@@ -13,26 +13,29 @@ El "Stagin area" se refiere la preparación de archivos que forman parte del pr�
 ![imagen](https://user-images.githubusercontent.com/102711643/168440904-a9b83292-75ef-43f4-9328-0e90e8050ba0.png)
 
 ## Comandos más usados y sintáxis
-adds a file to the [staging area](#stagin-area)
 > git add fileName
-
-### add all the files in a repository to the [staging area](#stagin-area)
+###adds a file to the [staging area](#stagin-area)
 > git add -A 
 or 
 > git add --all 
-### [commits](#commit) the [staging area](#stagin-area) changes to the local [repository](#términos-básicos)
+### add all the files in a repository to the [staging area](#stagin-area)
 git commit
-### automatically stage all modified files to be committed in our [repository](#términos-básicos)
+### [commits](#commit) the [staging area](#stagin-area) changes to the local [repository](#términos-básicos)
 > git commit -a
 (allows you to skip over running “git add” on all changed files)
-### add a commit message to a [commit](#commit)
+### automatically stage all modified files to be committed in our [repository](#términos-básicos)
 > git commit -m "feat: commit message"
-### edit/rectify our previous [commit](#commit)
+### add a commit message to a [commit](#commit)
+
 > git commit --amend -m "feat: Add runApp() function and update init file"
-### unstage files from [staging area](#stagin-area)
+### edit/rectify our previous [commit](#commit)
+
 > git reset HEAD -- path/to/file
-### unstage everything at once
+### unstage files from [staging area](#stagin-area)
+
 > git reset HEAD -- .
+### unstage everything at once
+
 ### git commit example
 > git add -A
 > git commit -m "Commit message or changes"
