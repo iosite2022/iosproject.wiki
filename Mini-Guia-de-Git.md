@@ -14,8 +14,9 @@ El "Stagin area" se refiere la preparación de archivos que forman parte del pr�
 [Development process in GitHub – Basic concepts (Infographic) by Jordi Cabot 2017](https://livablesoftware.com/development-process-in-github-basic-infographic/)
 ## Comandos más usados y sintáxis
 Lista de comandos frecuentemente usados al manejar repositorios.
-### * adds a file to the [staging area](#stagin-area)
-> git add fileName
+### adds a file to the [staging area](#stagin-area)
+```
+git add fileName
 ### add all the files in a repository to the [staging area](#stagin-area)
 > git add -A|--all 
 ### [commits](#commit) the [staging area](#stagin-area) changes to the local [repository](#términos-básicos)
