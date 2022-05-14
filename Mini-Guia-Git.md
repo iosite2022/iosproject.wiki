@@ -5,7 +5,7 @@
 ![imagen](https://user-images.githubusercontent.com/102711643/168440874-2fe32561-bc03-4fda-9dce-c146691f79c4.png)
 
 ### Más términos
-#### Stagin area
+# Stagin area
 asd
 
 ## Flujo de trabajo
