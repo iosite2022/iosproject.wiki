@@ -17,21 +17,40 @@ Lista de comandos frecuentemente usados al manejar repositorios.
 ### adds a file to the [staging area](#stagin-area)
 ```
 git add fileName
+```
 ### add all the files in a repository to the [staging area](#stagin-area)
-> git add -A|--all 
+```
+git add -A
+```
+or
+```
+--all 
+```
 ### [commits](#commit) the [staging area](#stagin-area) changes to the local [repository](#términos-básicos)
+```
 > git commit
+```
 ### automatically stage all modified files to be committed in our [repository](#términos-básicos)
-> git commit -a
+```
+git commit -a
+```
 (allows you to skip over running “git add” on all changed files)
 ### add a commit message to a [commit](#commit)
-> git commit -m "feat: commit message"
+```
+git commit -m "feat: commit message"
+```
 ### edit/rectify our previous [commit](#commit)
-> git commit --amend -m "feat: Add runApp() function and update init file"
+```
+git commit --amend -m "feat: Add runApp() function and update init file"
+```
 ### unstage files from [staging area](#stagin-area)
-> git reset HEAD -- path/to/file
+```
+git reset HEAD -- path/to/file
+```
 ### unstage everything at once
-> git reset HEAD -- .
+```
+git reset HEAD -- .
+```
 ### git commit example
 ```
 git add -A
