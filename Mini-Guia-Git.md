@@ -24,7 +24,7 @@ or
 [commits](#commit) the [staging area](#stagin-area) changes to the local repository
 git commit
 
-automatically stage all modified files to be committed in our repository
+automatically stage all modified files to be committed in our [repository](#términos-básicos)
 git commit -a
 (allows you to skip over running “git add” on all changed files)
 
