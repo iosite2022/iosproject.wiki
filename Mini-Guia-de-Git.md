@@ -5,10 +5,9 @@ Términosusados para hacer referencia a las funciones o comandos de Git.
 El "Stagin area" se refiere la preparación de archivos que forman parte del próximo [commit](#commit).
 ### Commit
 Captura una instantánea de los cambios que se han hecho al proyecto.
-### Pull
-Pull se encarga de sincronizar el contenido local con el contenido remoto.
-### Pull
-Push se utiliza para cargar el contenido creado por medio del commit.
+### Push & Pull
+**Push** se utiliza para cargar el contenido de la instantánea creada por medio del [commit](#commit) en el repositorio.
+**Pull** se encarga de sincronizar el contenido local con el contenido remoto.
 ### Términos básicos
 ![imagen](https://user-images.githubusercontent.com/102711643/168440874-2fe32561-bc03-4fda-9dce-c146691f79c4.png)
 [Términos de Git que debes conocer](https://ed.team/comunidad/terminos-de-git-que-debes-conocer)
