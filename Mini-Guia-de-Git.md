@@ -60,4 +60,4 @@ git add -A
 git commit -m "Commit message or changes"
 git push
 ```
-**Contenido recopilado. Créditos a quien corresponda.**
+**Contenido recopilado. Créditos a quien corresponda en los vínculos anexos.**
