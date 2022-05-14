@@ -3,16 +3,16 @@
 ## Terminología
 ![imagen](https://user-images.githubusercontent.com/102711643/168440874-2fe32561-bc03-4fda-9dce-c146691f79c4.png)
 
-##Flujo de trabajo
+## Flujo de trabajo
 ![imagen](https://user-images.githubusercontent.com/102711643/168440904-a9b83292-75ef-43f4-9328-0e90e8050ba0.png)
 
-##Comandos más usados y sintáxis
+## Comandos más usados y sintáxis
 adds a file to the Git staging area
-git add fileName
+> git add fileName
 
 add all the files in a repository to the staging
-git add -A
-git add --all
+>git add -A
+>git add --all
 
 commits the staged changes to the local repository
 git commit
