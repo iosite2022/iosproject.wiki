@@ -1,6 +1,6 @@
-#Comandos de GIT
+# Comandos de GIT
 
-##Terminología
+## Terminología
 ![imagen](https://user-images.githubusercontent.com/102711643/168440874-2fe32561-bc03-4fda-9dce-c146691f79c4.png)
 
 ##Flujo de trabajo
