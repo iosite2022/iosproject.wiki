@@ -5,7 +5,7 @@
 ![imagen](https://user-images.githubusercontent.com/102711643/168440874-2fe32561-bc03-4fda-9dce-c146691f79c4.png)
 
 ### Más términos
-# Stagin area
+#### Stagin area
 asd
 
 ## Flujo de trabajo
@@ -13,7 +13,7 @@ asd
 ![imagen](https://user-images.githubusercontent.com/102711643/168440904-a9b83292-75ef-43f4-9328-0e90e8050ba0.png)
 
 ## Comandos más usados y sintáxis
-adds a file to the Git [staging area](#staggin-area)
+adds a file to the Git [staging area](#stagin-area)
 > git add fileName
 
 add all the files in a repository to the staging
